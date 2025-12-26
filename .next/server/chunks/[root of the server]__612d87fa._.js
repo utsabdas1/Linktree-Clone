@@ -68,6 +68,7 @@ const uri = process.env.MONGODB_URI;
 const options = {};
 let client;
 let clientPromise;
+console.log("Loaded MONGODB_URI:", uri);
 if (!process.env.MONGODB_URI) {
     throw new Error('Add Mongo URI to .env.local');
 }

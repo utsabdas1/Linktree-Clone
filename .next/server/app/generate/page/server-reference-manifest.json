@@ -1,0 +1,27 @@
+{
+  "node": {
+    "7f36341f239d776260fcbbd3ed41ad6df7ab20292c": {
+      "workers": {
+        "app/generate/page": {
+          "moduleId": "[project]/.next-internal/server/app/generate/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/api/senddata/route.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/generate/page": "action-browser"
+      }
+    },
+    "7fc46deacc9d8deffb5f55a55719a2c86910838c70": {
+      "workers": {
+        "app/generate/page": {
+          "moduleId": "[project]/.next-internal/server/app/generate/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/api/senddata/route.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/generate/page": "action-browser"
+      }
+    }
+  },
+  "edge": {}
+}
